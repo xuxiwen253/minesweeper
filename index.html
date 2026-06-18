@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>扫雷 - Minesweeper</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 游戏容器 -->
+  <div class="game-container">
+    <!-- 标题 -->
+    <h1 class="game-title">💣 扫 雷 💣</h1>
+
+    <!-- 难度选择 -->
+    <div class="difficulty-selector">
+      <button class="diff-btn active" data-difficulty="beginner">初级</button>
+      <button class="diff-btn" data-difficulty="intermediate">中级</button>
+      <button class="diff-btn" data-difficulty="expert">高级</button>
+    </div>
+
+    <!-- 状态栏 -->
+    <div class="status-bar">
+      <div class="status-item">
+        <span class="status-label">💣 剩余</span>
+        <span class="status-value" id="mine-counter">10</span>
+      </div>
+
+      <button class="reset-btn" id="reset-btn">😊</button>
+
+      <div class="status-item">
+        <span class="status-label">⏱ 时间</span>
+        <span class="status-value" id="timer">0</span>
+      </div>
+    </div>
+
+    <!-- 游戏棋盘 -->
+    <div class="board-wrapper">
+      <div class="board" id="board"></div>
+    </div>
+
+    <!-- 游戏结果弹窗 -->
+    <div class="overlay" id="overlay">
+      <div class="modal" id="modal">
+        <div class="modal-icon" id="modal-icon"></div>
+        <h2 class="modal-title" id="modal-title"></h2>
+        <p class="modal-text" id="modal-text"></p>
+        <button class="modal-btn" id="modal-btn">再来一局</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/game.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
